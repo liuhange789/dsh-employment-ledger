@@ -1,0 +1,4 @@
+# Cordis Framework Patch Declaration for dsh-employment-ledger
+- insert:
+    - id: "dsh-employment-ledger"
+      name: "dsh-employment-ledger"
